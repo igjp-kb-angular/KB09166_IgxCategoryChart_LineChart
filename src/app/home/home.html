@@ -1,0 +1,19 @@
+<div style="max-width: 800px; padding: 24px; margin: auto; display: flex; flex-direction: column; gap: 12px">
+  <div>Renewable Electricity Generated</div>
+  <igx-legend #legend orientation="Horizontal"></igx-legend>
+  <igx-category-chart
+    width="100%"
+    height="300px"
+    chartType="Line"
+    [dataSource]="countryRenewableElectricity()"
+    [includedProperties]="['year', 'europe', 'china', 'america']"
+    yAxisTitle="TWh"
+    yAxisLabelLeftMargin="0"
+    yAxisTitleLeftMargin="10"
+    yAxisTitleRightMargin="5"
+    [isHorizontalZoomEnabled]="false"
+    [isVerticalZoomEnabled]="false"
+    computedPlotAreaMarginMode="Series"
+    [legend]="legend"
+  ></igx-category-chart>
+</div>
